@@ -12,7 +12,5 @@
             box.style.backgroundColor = "orange");
         box.addEventListener("mouseout", () =>
             box.innerText = "Mouse Out");
-        box.addEventListener("mouseenter", () =>
-            box.innerText = "Mouse Enter");
         box.addEventListener("mouseleave", () =>
             box.innerText = "Bye");
